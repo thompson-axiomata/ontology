@@ -1,3 +1,21 @@
+## Industrial Ontology Foundry Core · Independent study guide
+
+[Open Industrial Ontologies Foundry Core in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#iof-core) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/iof/) · [Publisher resource](https://github.com/iofoundry/ontology)
+
+Extends BFO 2020 with industrial concepts. Separate a manufacturing process from the product it creates.
+
+```mermaid
+flowchart LR
+    A["Machining process"] -->|"produces"| B["Component"]
+    B -->|"part of"| C["Assembly"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [iofoundry/ontology](https://github.com/iofoundry/ontology) at [`6031d1cbad`](https://github.com/iofoundry/ontology/commit/6031d1cbadeef679548746bb025bd305b2d61d32). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 ![Industrial Ontologies Foundry](https://cdn.shopify.com/s/files/1/0715/9303/4025/files/IOF_240x240.png?v=1678423553)
 
 # Industrial Ontologies Foundry
