@@ -1,6 +1,6 @@
 ## Industrial Ontologies Foundry · Independent study guide
 
-[Explore Industrial Ontologies Foundry in WebVOWL](https://webvowl.thompsonaxiomata.com/#iof-core) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/iof/) · [Publisher resource](https://github.com/iofoundry/ontology)
+[Explore Industrial Ontologies Foundry in WebVOWL](https://webvowl.thompsonaxiomata.com/#iof-core) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/iof/) · [Publisher resource](https://github.com/iofoundry/ontology) · [Official documentation](https://spec.industrialontologies.org/)
 
 Release_202604 · 2026-12-22 · Open Applications Group. All 25 files reached from the production entry point through the release catalog. [Publisher download](https://codeload.github.com/iofoundry/ontology/zip/refs/tags/Release_202604) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
