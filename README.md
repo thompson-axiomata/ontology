@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [iofoundry/ontology](https://github.com/iofoundry/ontology) at [`6031d1cbad`](https://github.com/iofoundry/ontology/commit/6031d1cbadeef679548746bb025bd305b2d61d32). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [iofoundry/ontology](https://github.com/iofoundry/ontology) at [`6031d1cbad`](https://github.com/iofoundry/ontology/commit/6031d1cbadeef679548746bb025bd305b2d61d32). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
