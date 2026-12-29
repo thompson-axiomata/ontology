@@ -4,6 +4,16 @@
 
 Release_202604 · 2026-12-22 · Open Applications Group. All 25 files reached from the production entry point through the release catalog. [Publisher download](https://codeload.github.com/iofoundry/ontology/zip/refs/tags/Release_202604) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
+<p align="center"><a href="https://thompson-axiomata.github.io/ontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/ontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Industrial Ontologies Foundry, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/ontology/) · 92 classes, 91 properties |
+| **Persistent IRI** | <https://spec.industrialontologies.org/ontology/AboutIOFProd/> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/iof> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/iof/> |
+| **License** | [CC BY 4.0](https://github.com/iofoundry/ontology/blob/Release_202604/LICENSE) |
+
 Extends BFO 2020 with industrial concepts. Separate a manufacturing process from the product it creates.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [iofoundry/ontology](https://github.com/iofoundry/ontology) at [`6031d1cbad`](https://github.com/iofoundry/ontology/commit/6031d1cbadeef679548746bb025bd305b2d61d32). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/ontology/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=ontology">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=ontology">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=ontology">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=ontology">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=ontology">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=ontology">Book a call</a></p>
 
 ---
 
